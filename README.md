@@ -1,3 +1,5 @@
+# MYsql code for Hospital Managment Analysis
+# impoer csv file into Mysql
 create database hospital;
 
 use hospital;
